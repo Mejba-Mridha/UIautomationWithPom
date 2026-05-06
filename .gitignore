@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables - NEVER commit this!
+.env
+
+# Logs
+logs/
+*.log
+
+# Reports & Screenshots
+reports/screenshots/
+reports/allure_results/
+reports/allure-report/
+
+# Pytest
+.pytest_cache/
+.cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

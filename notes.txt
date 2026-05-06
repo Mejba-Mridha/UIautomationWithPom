@@ -1,0 +1,39 @@
+# ========================
+# Useful Commands
+# ========================
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run all tests (verbose)
+pytest -v
+
+# Run specific test file
+pytest tests/test_login.py -v
+pytest tests/test_inventory.py -v
+
+# Run with browser & headless options
+pytest --test-browser=chrome --headless=False -v
+
+# Run full test suite with Allure
+python run_test_suite.py
+
+# Run with rerun on failure (3 retries)
+pytest --reruns 3 --reruns-delay 1 -v
+
+# ========================
+# Allure Report Commands
+# ========================
+
+# Generate report
+allure generate reports/allure_results -o reports/allure-report --clean
+
+# Open report in browser
+allure open reports/allure-report
+
+# ========================
+# SauceDemo Credentials (Public)
+# ========================
+# standard_user   / secret_sauce  -> Normal user
+# locked_out_user / secret_sauce  -> Locked out user
+# problem_user    / secret_sauce  -> Problem user
